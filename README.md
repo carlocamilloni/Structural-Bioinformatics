@@ -76,8 +76,27 @@ The following publications are to be considered as part of the course and should
 The exam consists of a PowerPoint presentation (max 10 minutes) of a scientific paper from the list below, followed by a few questions on the paper and the methods we have covered in the lectures. Lab reports will also contribute to the final grade. See the introductory slide above for more information.
 
 List of papers (academic year 2026/2027):
-To be announced 
 
+1. **Assessing structural prediction accuracy for nanobody–small molecule complexes**
+   Bori-Bru et al., *Protein Eng. Des. Sel.* 2026 — https://doi.org/10.1093/protein/gzag021
+2. **A chromatin biology assessment of AlphaFold3**
+   Bhargava, Wolberger & Rahman, *PNAS* 2026 — https://doi.org/10.1073/pnas.2621340123
+3. **Ultra-large virtual screening unveils potent agonists of the orphan receptor GPR139**
+   Cabeza de Vaca et al., *Nat. Commun.* 2025 — https://doi.org/10.1038/s41467-025-66845-y
+4. **Data-driven enhanced sampling of mechanistic pathways**
+   *PNAS* 2025 — https://doi.org/10.1073/pnas.2517169122
+5. **Martini 3 Limitations in Phospholipid Flip-Flop**
+   Kroutil et al., *J. Chem. Theory Comput.* 2025 — https://doi.org/10.1021/acs.jctc.5c00994
+6. **SARS-CoV-2 membrane protein conformations induce distinct membrane curvatures**
+   McTiernan et al., bioRxiv 2026 — https://doi.org/10.64898/2026.07.06.736641
+7. **Binding kinetics and intracellular signalling of new psychoactive substances at CB1**
+   Dutta & Shukla, *eLife* 2025 — https://doi.org/10.7554/eLife.98798
+8. **Insights into the catalytic activity of a metagenome-derived urethanase**
+    Świderek et al., *J. Am. Chem. Soc.* 2025 — https://doi.org/10.1021/jacs.5c13147
+9. **Atomically accurate de novo design of antibodies with RFdiffusion**
+    *Nature* 2026 — https://doi.org/10.1038/s41586-025-09721-5
+10. **Compartment-guided assembly of large-scale molecular models with Bentopy**
+    Westendorp et al., *Protein Sci.* 2026 — https://doi.org/10.1002/pro.70480
 ### Previous years
 
 Each past edition of the course is preserved as a git tag:
